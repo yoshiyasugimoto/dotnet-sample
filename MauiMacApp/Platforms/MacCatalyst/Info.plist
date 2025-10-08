@@ -9,8 +9,8 @@
 
     <!-- Specify the category for your app here. -->
     <!-- Please consult https://developer.apple.com/documentation/bundleresources/information_property_list/lsapplicationcategorytype -->
-    <!-- <key>LSApplicationCategoryType</key> -->
-    <!-- <string>public.app-category.YOUR-CATEGORY-HERE</string> -->
+    <key>LSApplicationCategoryType</key>
+	<string>public.app-category.productivity</string>
 	<key>UIDeviceFamily</key>
 	<array>
 		<integer>2</integer>
@@ -34,5 +34,13 @@
 	</array>
 	<key>XSAppIconAssets</key>
 	<string>Assets.xcassets/appicon.appiconset</string>
+	<key>NSOpenPanelUsageDescription</key>
+	<string>このアプリはPDFファイルを選択して読み込むために、ファイルアクセスが必要です。</string>
+	<key>NSDocumentsFolderUsageDescription</key>
+	<string>このアプリはPDFファイルにアクセスするために、ドキュメントフォルダへのアクセスが必要です。</string>
+	<key>NSDownloadsFolderUsageDescription</key>
+	<string>このアプリは一時ファイルを保存するためにダウンロードフォルダへのアクセスが必要です。</string>
+	<key>NSAllowsArbitraryLoads</key>
+	<true/>
 </dict>
 </plist>

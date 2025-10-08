@@ -26,10 +26,40 @@
 
             <Button
                 x:Name="CounterBtn"
-                Text="Click me" 
+                Text="Click me"
                 SemanticProperties.Hint="Counts the number of times you click"
                 Clicked="OnCounterClicked"
                 HorizontalOptions="Fill" />
+
+            <Button
+                x:Name="FilePickerBtn"
+                Text="ファイルを選択"
+                SemanticProperties.Hint="Click to select a PDF file"
+                Clicked="OnFilePickerClicked"
+                HorizontalOptions="Fill"
+                BackgroundColor="#007AFF" />
+
+            <Label
+                x:Name="SelectedFileLabel"
+                Text=""
+                Style="{StaticResource BodyStyle}"
+                HorizontalOptions="Center" />
+
+            <Button
+                x:Name="OcrBtn"
+                Text="PDF OCR実行"
+                SemanticProperties.Hint="Click to perform OCR on PDFs in pdf directory"
+                Clicked="OnOcrClicked"
+                HorizontalOptions="Fill"
+                BackgroundColor="#28A745" />
+
+            <ScrollView HeightRequest="300" VerticalOptions="FillAndExpand">
+                <Label
+                    x:Name="OcrResultLabel"
+                    Text=""
+                    Style="{StaticResource BodyStyle}"
+                    HorizontalOptions="Start" />
+            </ScrollView>
         </VerticalStackLayout>
     </ScrollView>
 

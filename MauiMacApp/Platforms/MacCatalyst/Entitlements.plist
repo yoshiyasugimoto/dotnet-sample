@@ -9,6 +9,12 @@
         <!-- When App Sandbox is enabled, this value is required to open outgoing network connections. -->
         <key>com.apple.security.network.client</key>
         <true/>
+        <!-- Allow access to user-selected files -->
+        <key>com.apple.security.files.user-selected.read-only</key>
+        <true/>
+        <!-- Allow access to Downloads folder -->
+        <key>com.apple.security.files.downloads.read-only</key>
+        <true/>
     </dict>
 </plist>
 
